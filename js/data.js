@@ -2051,6 +2051,18 @@ var data = {
       "hidden": false
     },
     {
+      "src": ["https://i.imgur.com/EAlJAhH.png"],
+      "thumbnail": "https://imgur.com/EAlJAhH.png",
+      "title": "Salem first time seeing the sun",
+      "artist": "Linked-Memories",
+      "artist_url": "https://x.com/linkex92",
+      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3n3aavjml5c2n",
+      "desc": "",
+      "date_str": "November 26, 2026",
+      "tags": [],
+      "hidden": false
+    },
+    {
       "src": ["https://i.imgur.com/RSUFFlN.png"],
       "thumbnail": "https://imgur.com/RSUFFlN.png",
       "title": "Finding Lachesis's Statue",
