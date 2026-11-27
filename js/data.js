@@ -2063,6 +2063,18 @@ var data = {
       "hidden": false
     },
     {
+      "src": ["https://i.imgur.com/qc4rGpB.png"],
+      "thumbnail": "https://imgur.com/qc4rGpB.png",
+      "title": "Tanya and Tigris",
+      "artist": "aiueOKOSO",
+      "artist_url": "https://x.com/aiueOKOSO",
+      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3n3dc4m2v2c2g",
+      "desc": "",
+      "date_str": "November 27, 2026",
+      "tags": [],
+      "hidden": false
+    },
+    {
       "src": ["https://i.imgur.com/RSUFFlN.png"],
       "thumbnail": "https://imgur.com/RSUFFlN.png",
       "title": "Finding Lachesis's Statue",
