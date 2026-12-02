@@ -576,6 +576,18 @@ var data = {
       "hidden": false
     },
     {
+      "src": ["https://i.imgur.com/akq0mE2.png"],
+      "thumbnail": "https://imgur.com/akq0mE2.png",
+      "title": "Asbel's Wind Chime",
+      "artist": "cold_ohiya",
+      "artist_url": "https://x.com/cold_ohiya",
+      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3n3ndyub42s2a",
+      "desc": "",
+      "date_str": "December 1, 2026",
+      "tags": [],
+      "hidden": false
+    },
+    {
       "src": ["https://i.imgur.com/2KhdsPF.png"],
       "thumbnail": "https://i.imgur.com/2KhdsPF.png",
       "title": "Fiana Sara",
@@ -864,6 +876,30 @@ var data = {
       "hidden": false
     },
     {
+      "src": ["https://i.imgur.com/GMHr7K1.png"],
+      "thumbnail": "https://i.imgur.com/GMHr7K1.png",
+      "title": "Leif and Asbel Children",
+      "artist": "kuohsan",
+      "artist_url": "https://x.com/kuohsan",
+      "art_url": "https://x.com/kuohsan/status/1711228236301218108",
+      "desc": "Flashback from Chapters 3 and 7",
+      "date_str": "October 8, 2023",
+      "tags": [],
+      "hidden": false
+    },
+    {
+      "src": ["https://i.imgur.com/1I3pxxH.png"],
+      "thumbnail": "https://i.imgur.com/1I3pxxH.png",
+      "title": "Leif and Asbel Bonus Sketch",
+      "artist": "kuohsan",
+      "artist_url": "https://x.com/kuohsan",
+      "art_url": "",
+      "desc": "",
+      "date_str": "",
+      "tags": [],
+      "hidden": false
+    },
+    {
       "src": ["https://i.imgur.com/7iWrezB.jpg"],
       "thumbnail": "https://i.imgur.com/7iWrezB.jpg",
       "title": "Leif Shot",
@@ -894,7 +930,7 @@ var data = {
       "artist": "aiueOKOSO",
       "artist_url": "https://x.com/aiueOKOSO",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3n3dc4m2v2c2g",
-      "desc": "",
+      "desc": "Tanya and Dagdar from Chapter 32",
       "date_str": "November 27, 2026",
       "tags": [],
       "hidden": false
@@ -906,7 +942,7 @@ var data = {
       "artist": "aiueOKOSO",
       "artist_url": "https://x.com/aiueOKOSO",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mry5yvhvw223",
-      "desc": "",
+      "desc": "Nanna in Chapter 32",
       "date_str": "July 28, 2026",
       "tags": [],
       "hidden": false
@@ -954,7 +990,7 @@ var data = {
       "artist": "YaeSakura",
       "artist_url": "https://x.com/sakuya20045",
       "art_url": "https://x.com/sakuya20045/status/2072890280626511972",
-      "desc": "",
+      "desc": "Tine, Linoan, and Sara from Chapter 44",
       "date_str": "July 2, 2026",
       "tags": [],
       "hidden": false
@@ -966,7 +1002,7 @@ var data = {
       "artist": "Zerun0",
       "artist_url": "https://zerun0.tumblr.com/",
       "art_url": "",
-      "desc": "",
+      "desc": "Leif and Julia in Chapter 44",
       "date_str": "September 23, 2026",
       "tags": [],
       "hidden": false
@@ -978,7 +1014,7 @@ var data = {
       "artist": "asphodelis",
       "artist_url": "https://bsky.app/profile/asphodelis.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mthtivwyss2n",
-      "desc": "",
+      "desc": "Ced and Leif in Chapter 45",
       "date_str": "August 18, 2026",
       "tags": [],
       "hidden": false
@@ -1002,7 +1038,7 @@ var data = {
       "artist": "asphodelis",
       "artist_url": "https://bsky.app/profile/asphodelis.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m5fdt5dgvk2b",
-      "desc": "",
+      "desc": "Eyvel giving Leif birthday dandelions from Chapter 50",
       "date_str": "November 9, 2025",
       "tags": [],
       "hidden": false
@@ -1014,7 +1050,7 @@ var data = {
       "artist": "dewborb",
       "artist_url": "https://bsky.app/profile/dewborb.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lq6x654qck26",
-      "desc": "",
+      "desc": "Nanna and Leif in Chapter 53",
       "date_str": "May 27, 2025",
       "tags": [],
       "hidden": false
@@ -1223,30 +1259,7 @@ var data = {
       "tags": [],
       "hidden": false
     },
-    {
-      "src": ["https://i.imgur.com/GMHr7K1.png"],
-      "thumbnail": "https://i.imgur.com/GMHr7K1.png",
-      "title": "Leif and Asbel Children",
-      "artist": "kuohsan",
-      "artist_url": "https://x.com/kuohsan",
-      "art_url": "https://x.com/kuohsan/status/1711228236301218108",
-      "desc": "",
-      "date_str": "October 8, 2023",
-      "tags": [],
-      "hidden": false
-    },
-    {
-      "src": ["https://i.imgur.com/1I3pxxH.png"],
-      "thumbnail": "https://i.imgur.com/1I3pxxH.png",
-      "title": "Leif and Asbel Bonus Sketch",
-      "artist": "kuohsan",
-      "artist_url": "https://x.com/kuohsan",
-      "art_url": "",
-      "desc": "",
-      "date_str": "",
-      "tags": [],
-      "hidden": false
-    },
+    
     {
       "src": ["https://i.imgur.com/xqdhM4x.png"],
       "thumbnail": "https://imgur.com/xqdhM4x.png",
@@ -1630,18 +1643,7 @@ var data = {
       "tags": [],
       "hidden": false
     },
-    {
-      "src": ["https://i.imgur.com/akq0mE2.png"],
-      "thumbnail": "https://imgur.com/akq0mE2.png",
-      "title": "Asbel's Wind Chime",
-      "artist": "cold_ohiya",
-      "artist_url": "https://x.com/cold_ohiya",
-      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3n3ndyub42s2a",
-      "desc": "",
-      "date_str": "December 1, 2026",
-      "tags": [],
-      "hidden": false
-    },
+    
     {
       "src": ["https://i.imgur.com/vvOkmml.png"],
       "thumbnail": "https://imgur.com/vvOkmml.png",
