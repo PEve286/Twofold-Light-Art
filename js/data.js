@@ -876,6 +876,42 @@ var data = {
       "hidden": false
     },
     {
+      "src": ["https://i.imgur.com/nIYzgCi.png"],
+      "thumbnail": "https://imgur.com/nIYzgCi.png",
+      "title": "Deadlord Selfina",
+      "artist": "Dt75Art",
+      "artist_url": "https://bsky.app/profile/dt75art.bsky.social",
+      "art_url": "https://bsky.app/profile/dt75art.bsky.social/post/3mgzoondeik2z",
+      "desc": "",
+      "date_str": "March 13, 2026",
+      "tags": [],
+      "hidden": false
+    },
+    {
+      "src": ["https://i.imgur.com/qc4rGpB.png"],
+      "thumbnail": "https://imgur.com/qc4rGpB.png",
+      "title": "Tanya and Tigris",
+      "artist": "aiueOKOSO",
+      "artist_url": "https://x.com/aiueOKOSO",
+      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3n3dc4m2v2c2g",
+      "desc": "",
+      "date_str": "November 27, 2026",
+      "tags": [],
+      "hidden": false
+    },
+    {
+      "src": ["https://i.imgur.com/RSUFFlN.png"],
+      "thumbnail": "https://imgur.com/RSUFFlN.png",
+      "title": "Finding Lachesis's Statue",
+      "artist": "aiueOKOSO",
+      "artist_url": "https://x.com/aiueOKOSO",
+      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mry5yvhvw223",
+      "desc": "",
+      "date_str": "July 28, 2026",
+      "tags": [],
+      "hidden": false
+    },
+    {
       "src": ["https://i.imgur.com/oGQ5662.jpg"],
       "thumbnail": "https://i.imgur.com/oGQ5662.jpg",
       "title": "Ward Spell",
@@ -912,6 +948,18 @@ var data = {
       "hidden": false
     },
     {
+      "src": ["https://i.imgur.com/NiIxWCP.png"],
+      "thumbnail": "https://imgur.com/NiIxWCP.png",
+      "title": "Tine braiding Linoan's hair",
+      "artist": "YaeSakura",
+      "artist_url": "https://x.com/sakuya20045",
+      "art_url": "https://x.com/sakuya20045/status/2072890280626511972",
+      "desc": "",
+      "date_str": "July 2, 2026",
+      "tags": [],
+      "hidden": false
+    },
+    {
       "src": ["https://i.imgur.com/8kqiVfI.png"],
       "thumbnail": "https://imgur.com/8kqiVfI.png",
       "title": "Leif and Julia meet in Silesse",
@@ -924,6 +972,18 @@ var data = {
       "hidden": false
     },
     {
+      "src": ["https://i.imgur.com/gMQzDWQ.png"],
+      "thumbnail": "https://imgur.com/gMQzDWQ.png",
+      "title": "Ced teaching Leif to dance",
+      "artist": "asphodelis",
+      "artist_url": "https://bsky.app/profile/asphodelis.bsky.social",
+      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mthtivwyss2n",
+      "desc": "",
+      "date_str": "August 18, 2026",
+      "tags": [],
+      "hidden": false
+    },
+    {
       "src": ["https://i.imgur.com/W4QRNyF.jpg"],
       "thumbnail": "https://i.imgur.com/W4QRNyF.jpg",
       "title": "Leif Asbel Nanna Stargazing",
@@ -932,6 +992,30 @@ var data = {
       "art_url": "https://x.com/hiomaika/status/1643008015392448512",
       "desc": "Nanna, Leif, and Asbel stargazing from Chapter 48",
       "date_str": "April 3, 2023",
+      "tags": [],
+      "hidden": false
+    },
+    {
+      "src": ["https://i.imgur.com/iPzuUFJ.png"],
+      "thumbnail": "https://imgur.com/iPzuUFJ.png",
+      "title": "Aed Leif and Eyvel",
+      "artist": "asphodelis",
+      "artist_url": "https://bsky.app/profile/asphodelis.bsky.social",
+      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m5fdt5dgvk2b",
+      "desc": "",
+      "date_str": "November 9, 2025",
+      "tags": [],
+      "hidden": false
+    },
+    {
+      "src": ["https://i.imgur.com/11pUIUL.png"],
+      "thumbnail": "https://imgur.com/11pUIUL.png",
+      "title": "Nanna Touching Leif's Scars",
+      "artist": "dewborb",
+      "artist_url": "https://bsky.app/profile/dewborb.bsky.social",
+      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lq6x654qck26",
+      "desc": "",
+      "date_str": "May 27, 2025",
       "tags": [],
       "hidden": false
     },
@@ -1559,18 +1643,6 @@ var data = {
       "hidden": false
     },
     {
-      "src": ["https://i.imgur.com/11pUIUL.png"],
-      "thumbnail": "https://imgur.com/11pUIUL.png",
-      "title": "Nanna Touching Leif's Scars",
-      "artist": "dewborb",
-      "artist_url": "https://bsky.app/profile/dewborb.bsky.social",
-      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lq6x654qck26",
-      "desc": "",
-      "date_str": "May 27, 2025",
-      "tags": [],
-      "hidden": false
-    },
-    {
       "src": ["https://i.imgur.com/vvOkmml.png"],
       "thumbnail": "https://imgur.com/vvOkmml.png",
       "title": "Diarmuid and Fergus",
@@ -1990,18 +2062,7 @@ var data = {
       "tags": [],
       "hidden": false
     },
-    {
-      "src": ["https://i.imgur.com/iPzuUFJ.png"],
-      "thumbnail": "https://imgur.com/iPzuUFJ.png",
-      "title": "Aed Leif and Eyvel",
-      "artist": "asphodelis",
-      "artist_url": "https://bsky.app/profile/asphodelis.bsky.social",
-      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m5fdt5dgvk2b",
-      "desc": "",
-      "date_str": "November 9, 2025",
-      "tags": [],
-      "hidden": false
-    },
+    
     {
       "src": ["https://i.imgur.com/SAyaXwp.png"],
       "thumbnail": "https://imgur.com/SAyaXwp.png",
@@ -2027,30 +2088,6 @@ var data = {
       "hidden": false
     },
     {
-      "src": ["https://i.imgur.com/NiIxWCP.png"],
-      "thumbnail": "https://imgur.com/NiIxWCP.png",
-      "title": "Tine braiding Linoan's hair",
-      "artist": "YaeSakura",
-      "artist_url": "https://x.com/sakuya20045",
-      "art_url": "https://x.com/sakuya20045/status/2072890280626511972",
-      "desc": "",
-      "date_str": "July 2, 2026",
-      "tags": [],
-      "hidden": false
-    },
-    {
-      "src": ["https://i.imgur.com/gMQzDWQ.png"],
-      "thumbnail": "https://imgur.com/gMQzDWQ.png",
-      "title": "Ced teaching Leif to dance",
-      "artist": "asphodelis",
-      "artist_url": "https://bsky.app/profile/asphodelis.bsky.social",
-      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mthtivwyss2n",
-      "desc": "",
-      "date_str": "August 18, 2026",
-      "tags": [],
-      "hidden": false
-    },
-    {
       "src": ["https://i.imgur.com/D18AFWL.png"],
       "thumbnail": "https://imgur.com/D18AFWL.png",
       "title": "Last of the Dandelions",
@@ -2071,42 +2108,6 @@ var data = {
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3n3aavjml5c2n",
       "desc": "",
       "date_str": "November 26, 2026",
-      "tags": [],
-      "hidden": false
-    },
-    {
-      "src": ["https://i.imgur.com/qc4rGpB.png"],
-      "thumbnail": "https://imgur.com/qc4rGpB.png",
-      "title": "Tanya and Tigris",
-      "artist": "aiueOKOSO",
-      "artist_url": "https://x.com/aiueOKOSO",
-      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3n3dc4m2v2c2g",
-      "desc": "",
-      "date_str": "November 27, 2026",
-      "tags": [],
-      "hidden": false
-    },
-    {
-      "src": ["https://i.imgur.com/RSUFFlN.png"],
-      "thumbnail": "https://imgur.com/RSUFFlN.png",
-      "title": "Finding Lachesis's Statue",
-      "artist": "aiueOKOSO",
-      "artist_url": "https://x.com/aiueOKOSO",
-      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mry5yvhvw223",
-      "desc": "",
-      "date_str": "July 28, 2026",
-      "tags": [],
-      "hidden": false
-    },
-    {
-      "src": ["https://i.imgur.com/nIYzgCi.png"],
-      "thumbnail": "https://imgur.com/nIYzgCi.png",
-      "title": "Deadlord Selfina",
-      "artist": "Dt75Art",
-      "artist_url": "https://bsky.app/profile/dt75art.bsky.social",
-      "art_url": "https://bsky.app/profile/dt75art.bsky.social/post/3mgzoondeik2z",
-      "desc": "",
-      "date_str": "March 13, 2026",
       "tags": [],
       "hidden": false
     },
