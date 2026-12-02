@@ -456,6 +456,18 @@ var data = {
       "hidden": false
     },
     {
+      "src": ["https://i.imgur.com/z1M8tS5.jpg"],
+      "thumbnail": "https://i.imgur.com/z1M8tS5.jpg",
+      "title": "King Arion v3",
+      "artist": "spectacledraws",
+      "artist_url": "https://bsky.app/profile/spectacledraws.bsky.social",
+      "art_url": "",
+      "desc": "",
+      "date_str": "",
+      "tags": [],
+      "hidden": false
+    },
+    {
       "src": ["https://i.imgur.com/DjEayiM.jpg"],
       "thumbnail": "https://i.imgur.com/DjEayiM.jpg",
       "title": "King Ced v1",
@@ -1043,18 +1055,7 @@ var data = {
       "tags": [],
       "hidden": false
     },
-    {
-      "src": ["https://i.imgur.com/z1M8tS5.jpg"],
-      "thumbnail": "https://i.imgur.com/z1M8tS5.jpg",
-      "title": "King Arion v3",
-      "artist": "spectacledraws",
-      "artist_url": "https://bsky.app/profile/spectacledraws.bsky.social",
-      "art_url": "",
-      "desc": "",
-      "date_str": "",
-      "tags": [],
-      "hidden": false
-    },
+    
     {
       "src": ["https://i.imgur.com/2nl7oOI.png"],
       "thumbnail": "https://imgur.com/2nl7oOI.png",
