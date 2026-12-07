@@ -851,66 +851,7 @@ var data = {
       "tags": [],
       "hidden": false
     },
-    {
-      "src": ["https://i.imgur.com/CCOq3CM.jpg"],
-      "thumbnail": "https://i.imgur.com/CCOq3CM.jpg",
-      "title": "Leif Hydrangeas",
-      "artist": "tsunrugi",
-      "artist_url": "https://x.com/tsunrugi",
-      "art_url": "https://x.com/PEve862/status/1576592198799306752",
-      "desc": "",
-      "date_str": "October 2, 2022",
-      "tags": [],
-      "hidden": false
-    },
-    {
-      "src": ["https://i.imgur.com/QmOgywX.png"],
-      "thumbnail": "https://i.imgur.com/QmOgywX.png",
-      "title": "Linoan Magnolias",
-      "artist": "tsunrugi",
-      "artist_url": "https://x.com/tsunrugi",
-      "art_url": "https://x.com/PEve862/status/1701588015536021651",
-      "desc": "",
-      "date_str": "September 12, 2023",
-      "tags": [],
-      "hidden": false
-    },
-    {
-      "src": ["https://i.imgur.com/KBsaMXf.jpg"],
-      "thumbnail": "https://i.imgur.com/KBsaMXf.jpg",
-      "title": "Sara Lotuses",
-      "artist": "tsunrugi",
-      "artist_url": "https://x.com/tsunrugi",
-      "art_url": "",
-      "desc": "",
-      "date_str": "",
-      "tags": [],
-      "hidden": false
-    },
-    {
-      "src": ["https://i.imgur.com/FIwDjCu.jpg"],
-      "thumbnail": "https://i.imgur.com/FIwDjCu.jpg",
-      "title": "Queen Erinys",
-      "artist": "Sua_sua_en",
-      "artist_url": "https://x.com/Sua_sua_en",
-      "art_url": "https://x.com/Sua_sua_en/status/1737997869666488569",
-      "desc": "Queen Erinys with hers and Lewyn's flowers",
-      "date_str": "December 21, 2023",
-      "tags": [],
-      "hidden": false
-    },
-    {
-      "src": ["https://i.imgur.com/wluB1XG.png"],
-      "thumbnail": "https://imgur.com/wluB1XG.png",
-      "title": "King Ced portrait",
-      "artist": "Kiryuu_Sara",
-      "artist_url": "https://x.com/Kiryuu_Sara",
-      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lb345dkbuk2g",
-      "desc": "",
-      "date_str": "November 16, 2024",
-      "tags": [],
-      "hidden": false
-    },
+    
     {
       "src": ["https://i.imgur.com/JkRr3qO.jpg"],
       "thumbnail": "https://i.imgur.com/JkRr3qO.jpg",
@@ -1440,6 +1381,18 @@ var data = {
       "hidden": false
     },
     {
+      "src": ["https://i.imgur.com/0FEwjX5.png"],
+      "thumbnail": "https://imgur.com/0FEwjX5.png",
+      "title": "Nanna dual wield",
+      "artist": "Giraaz Studio",
+      "artist_url": "https://bsky.app/profile/giraazstudio.bsky.social",
+      "art_url": "",
+      "desc": "Nanna with the Loptous Sword and Earth Sword",
+      "date_str": "December 6, 2026",
+      "tags": [],
+      "hidden": false
+    },
+    {
       "src": ["https://i.imgur.com/eGcZf4P.png"],
       "thumbnail": "https://imgur.com/eGcZf4P.png",
       "title": "Leif Tarot",
@@ -1585,12 +1538,48 @@ var data = {
     {
       "src": ["https://i.imgur.com/yXlfrBu.png"],
       "thumbnail": "https://imgur.com/yXlfrBu.png",
-      "title": "Better Without",
+      "title": "Irreverant",
       "artist": "Leenaegin",
       "artist_url": "https://x.com/leenaegin",
       "art_url": "https://x.com/PEve862/status/1878943976839131395",
       "desc": "",
       "date_str": "January 13, 2025",
+      "tags": [],
+      "hidden": false
+    },
+    {
+      "src": ["https://i.imgur.com/CCOq3CM.jpg"],
+      "thumbnail": "https://i.imgur.com/CCOq3CM.jpg",
+      "title": "Leif Hydrangeas",
+      "artist": "tsunrugi",
+      "artist_url": "https://x.com/tsunrugi",
+      "art_url": "https://x.com/PEve862/status/1576592198799306752",
+      "desc": "",
+      "date_str": "October 2, 2022",
+      "tags": [],
+      "hidden": false
+    },
+    {
+      "src": ["https://i.imgur.com/QmOgywX.png"],
+      "thumbnail": "https://i.imgur.com/QmOgywX.png",
+      "title": "Linoan Magnolias",
+      "artist": "tsunrugi",
+      "artist_url": "https://x.com/tsunrugi",
+      "art_url": "https://x.com/PEve862/status/1701588015536021651",
+      "desc": "",
+      "date_str": "September 12, 2023",
+      "tags": [],
+      "hidden": false
+    },
+    {
+      "src": ["https://i.imgur.com/KBsaMXf.jpg"],
+      "thumbnail": "https://i.imgur.com/KBsaMXf.jpg",
+      "title": "Sara Lotuses",
+      "artist": "tsunrugi",
+      "artist_url": "https://x.com/tsunrugi",
+      "art_url": "",
+      "desc": "",
+      "date_str": "",
       "tags": [],
       "hidden": false
     },
@@ -1919,6 +1908,30 @@ var data = {
       "hidden": false
     },
     {
+      "src": ["https://i.imgur.com/FIwDjCu.jpg"],
+      "thumbnail": "https://i.imgur.com/FIwDjCu.jpg",
+      "title": "Queen Erinys",
+      "artist": "Sua_sua_en",
+      "artist_url": "https://x.com/Sua_sua_en",
+      "art_url": "https://x.com/Sua_sua_en/status/1737997869666488569",
+      "desc": "Queen Erinys with hers and Lewyn's flowers",
+      "date_str": "December 21, 2023",
+      "tags": [],
+      "hidden": false
+    },
+    {
+      "src": ["https://i.imgur.com/wluB1XG.png"],
+      "thumbnail": "https://imgur.com/wluB1XG.png",
+      "title": "King Ced portrait",
+      "artist": "Kiryuu_Sara",
+      "artist_url": "https://x.com/Kiryuu_Sara",
+      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lb345dkbuk2g",
+      "desc": "",
+      "date_str": "November 16, 2024",
+      "tags": [],
+      "hidden": false
+    },
+    {
       "src": ["https://i.imgur.com/rPmUL5Y.png"],
       "thumbnail": "https://imgur.com/rPmUL5Y.png",
       "title": "Lara lily of the valley and forget me nots",
@@ -2032,8 +2045,8 @@ var data = {
       "title": "Julia twins white lily",
       "artist": "Peebs",
       "artist_url": "https://x.com/stupiderat",
-      "art_url": "",
-      "desc": "",
+      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3my5xyymiqk26",
+      "desc": "Julia looking at hers and Julius's flowers, white lilies",
       "date_str": "September 10, 2026",
       "tags": [],
       "hidden": false
