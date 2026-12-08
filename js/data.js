@@ -1956,6 +1956,18 @@ var data = {
       "hidden": false
     },
     {
+      "src": ["https://i.imgur.com/nUAhIjo.png"],
+      "thumbnail": "https://imgur.com/nUAhIjo.png",
+      "title": "Ethnia of House Friege",
+      "artist": "Yeouko",
+      "artist_url": "https://bsky.app/profile/yeouko.bsky.social",
+      "art_url": "",
+      "desc": "Ethnia with Bloom's datura and Tailtiu's crocus flowers",
+      "date_str": "December 7, 2026",
+      "tags": [],
+      "hidden": "false"
+    },
+    {
       "src": "https://i.imgur.com/9x7jnkg.png",
       "thumbnail": "https://i.imgur.com/9x7jnkg.png",
       "title": "Erinys Flowers of Those Who Came Before",
