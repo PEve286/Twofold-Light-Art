@@ -871,7 +871,7 @@ var data = {
       "artist": "moonclovermello",
       "artist_url": "https://x.com/moonclovermello",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3n2p32aaatc23",
-      "desc": "",
+      "desc": "Asbel holding the Shield Ring given to Leif by Romeo's mother and passed on to him",
       "date_str": "November 2, 2026",
       "tags": [],
       "hidden": false
@@ -883,8 +883,20 @@ var data = {
       "artist": "moonclovermello",
       "artist_url": "https://x.com/moonclovermello",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3n2p32aaatc23",
-      "desc": "",
+      "desc": "Tine wearing the Magic Ring given to Olwen by Rosa's mother and passed on to her",
       "date_str": "November 18, 2026",
+      "tags": [],
+      "hidden": false
+    },
+    {
+      "src": ["https://i.imgur.com/EAlJAhH.png"],
+      "thumbnail": "https://imgur.com/EAlJAhH.png",
+      "title": "Salem first time seeing the sun",
+      "artist": "Linked-Memories",
+      "artist_url": "https://x.com/linkex92",
+      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3n3aavjml5c2n",
+      "desc": "Salem's first time above ground after growing up in hiding beneath the Aed Shrine",
+      "date_str": "November 26, 2026",
       "tags": [],
       "hidden": false
     },
@@ -907,8 +919,8 @@ var data = {
       "artist": "kuohsan",
       "artist_url": "https://x.com/kuohsan",
       "art_url": "",
-      "desc": "",
-      "date_str": "",
+      "desc": "Flashback from Chapter 3 and 7",
+      "date_str": "October 8, 2023",
       "tags": [],
       "hidden": false
     },
@@ -955,7 +967,7 @@ var data = {
       "artist": "Dt75Art",
       "artist_url": "https://bsky.app/profile/dt75art.bsky.social",
       "art_url": "https://bsky.app/profile/dt75art.bsky.social/post/3mgzoondeik2z",
-      "desc": "",
+      "desc": "Selfina as a Deadlord from Chapter 32",
       "date_str": "March 13, 2026",
       "tags": [],
       "hidden": false
@@ -979,7 +991,7 @@ var data = {
       "artist": "aiueOKOSO",
       "artist_url": "https://x.com/aiueOKOSO",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mry5yvhvw223",
-      "desc": "Nanna in Chapter 32",
+      "desc": "Nanna finding Lachesis's statue from Chapter 32",
       "date_str": "July 28, 2026",
       "tags": [],
       "hidden": false
@@ -1003,7 +1015,7 @@ var data = {
       "artist": "minorudonguri",
       "artist_url": "https://x.com/minorudonguri",
       "art_url": "https://skeb.jp/@minorudonguri/works/54",
-      "desc": "Linoan coronating Leif from Chapter 41",
+      "desc": "Linoan crowning Leif from Chapter 41",
       "date_str": "January 15, 2024",
       "tags": [],
       "hidden": false
@@ -1027,7 +1039,7 @@ var data = {
       "artist": "Zerun0",
       "artist_url": "https://zerun0.tumblr.com/",
       "art_url": "",
-      "desc": "Leif and Julia in Chapter 44",
+      "desc": "Leif and Julia meeting from Chapter 44",
       "date_str": "September 23, 2026",
       "tags": [],
       "hidden": false
@@ -1039,7 +1051,7 @@ var data = {
       "artist": "asphodelis",
       "artist_url": "https://bsky.app/profile/asphodelis.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mthtivwyss2n",
-      "desc": "Ced and Leif in Chapter 45",
+      "desc": "Ced teaching Leif to dance from Chapter 45",
       "date_str": "August 18, 2026",
       "tags": [],
       "hidden": false
@@ -1075,7 +1087,7 @@ var data = {
       "artist": "dewborb",
       "artist_url": "https://bsky.app/profile/dewborb.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lq6x654qck26",
-      "desc": "Nanna and Leif in Chapter 53",
+      "desc": "Nanna touching Leif's scars from Chapter 53",
       "date_str": "May 27, 2025",
       "tags": [],
       "hidden": false
@@ -1088,7 +1100,7 @@ var data = {
       "artist_url": "https://x.com/riallian",
       "art_url": "",
       "desc": "",
-      "date_str": "",
+      "date_str": "May 10, 2022",
       "tags": [],
       "hidden": false
     },
@@ -2124,18 +2136,7 @@ var data = {
       "tags": [],
       "hidden": false
     },
-    {
-      "src": ["https://i.imgur.com/EAlJAhH.png"],
-      "thumbnail": "https://imgur.com/EAlJAhH.png",
-      "title": "Salem first time seeing the sun",
-      "artist": "Linked-Memories",
-      "artist_url": "https://x.com/linkex92",
-      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3n3aavjml5c2n",
-      "desc": "",
-      "date_str": "November 26, 2026",
-      "tags": [],
-      "hidden": false
-    },
+    
     {
       "src": ["https://i.imgur.com/cbq7ApS.png"],
       "thumbnail": "https://imgur.com/cbq7ApS.png",
