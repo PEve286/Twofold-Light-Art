@@ -889,18 +889,6 @@ var data = {
       "hidden": false
     },
     {
-      "src": ["https://i.imgur.com/6ywj8MC.jpg"],
-      "thumbnail": "https://i.imgur.com/6ywj8MC.jpg",
-      "title": "Sketches",
-      "artist": "AdamCreyton",
-      "artist_url": "https://bsky.app/profile/adamcreyton.bsky.social",
-      "art_url": "",
-      "desc": "Sketches based on scenes from the first twelve chapters",
-      "date_str": "",
-      "tags": [],
-      "hidden": false
-    },
-    {
       "src": ["https://i.imgur.com/GMHr7K1.png"],
       "thumbnail": "https://i.imgur.com/GMHr7K1.png",
       "title": "Leif and Asbel Children",
@@ -925,6 +913,18 @@ var data = {
       "hidden": false
     },
     {
+      "src": ["https://i.imgur.com/6ywj8MC.jpg"],
+      "thumbnail": "https://i.imgur.com/6ywj8MC.jpg",
+      "title": "Sketches",
+      "artist": "AdamCreyton",
+      "artist_url": "https://bsky.app/profile/adamcreyton.bsky.social",
+      "art_url": "",
+      "desc": "Sketches based on scenes from the first twelve chapters",
+      "date_str": "",
+      "tags": [],
+      "hidden": false
+    },
+    {
       "src": ["https://i.imgur.com/7iWrezB.jpg"],
       "thumbnail": "https://i.imgur.com/7iWrezB.jpg",
       "title": "Leif Shot",
@@ -933,6 +933,18 @@ var data = {
       "art_url": "https://x.com/vermiformish/status/1613299161885020161",
       "desc": "Leif in Chapter 12",
       "date_str": "January 11, 2023",
+      "tags": [],
+      "hidden": false
+    },
+    {
+      "src": ["https://i.imgur.com/oGQ5662.jpg"],
+      "thumbnail": "https://i.imgur.com/oGQ5662.jpg",
+      "title": "Ward Spell",
+      "artist": "iamClarex2",
+      "artist_url": "https://x.com/iamClarex2",
+      "art_url": "https://x.com/iamClarex2/status/1711254244131791129",
+      "desc": "Leif casting his Ward spell on Finn in Chapter 29",
+      "date_str": "October 9, 2023",
       "tags": [],
       "hidden": false
     },
@@ -969,18 +981,6 @@ var data = {
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mry5yvhvw223",
       "desc": "Nanna in Chapter 32",
       "date_str": "July 28, 2026",
-      "tags": [],
-      "hidden": false
-    },
-    {
-      "src": ["https://i.imgur.com/oGQ5662.jpg"],
-      "thumbnail": "https://i.imgur.com/oGQ5662.jpg",
-      "title": "Ward Spell",
-      "artist": "iamClarex2",
-      "artist_url": "https://x.com/iamClarex2",
-      "art_url": "https://x.com/iamClarex2/status/1711254244131791129",
-      "desc": "Leif casting his Ward spell on Finn in Chapter 29",
-      "date_str": "October 9, 2023",
       "tags": [],
       "hidden": false
     },
