@@ -1965,7 +1965,7 @@ var data = {
       "desc": "Ethnia with Bloom's datura and Tailtiu's crocus flowers",
       "date_str": "December 7, 2026",
       "tags": [],
-      "hidden": "false"
+      "hidden": false
     },
     {
       "src": "https://i.imgur.com/9x7jnkg.png",
