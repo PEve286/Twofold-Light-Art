@@ -851,7 +851,30 @@ var data = {
       "tags": [],
       "hidden": false
     },
-    
+    {
+      "src": ["https://i.imgur.com/SAyaXwp.png"],
+      "thumbnail": "https://imgur.com/SAyaXwp.png",
+      "title": "Arvis and Saias light magic",
+      "artist": "Kuoh",
+      "artist_url": "https://x.com/kuohsan",
+      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mmabwwabic2z",
+      "desc": "Saias encouraging Arvis to try light magic again",
+      "date_str": "May 19, 2026",
+      "tags": [],
+      "hidden": false
+    },
+    {
+      "src": ["https://i.imgur.com/Sc6yWo8.png"],
+      "thumbnail": "https://imgur.com/Sc6yWo8.png",
+      "title": "Saias fire magic bonus sketch",
+      "artist": "Kuoh",
+      "artist_url": "https://x.com/kuohsan",
+      "art_url": "",
+      "desc": "Saias practicing fire magic",
+      "date_str": "May 19, 2026",
+      "tags": [],
+      "hidden": false
+    },
     {
       "src": ["https://i.imgur.com/JkRr3qO.jpg"],
       "thumbnail": "https://i.imgur.com/JkRr3qO.jpg",
@@ -1854,7 +1877,7 @@ var data = {
       "artist": "CardQueen",
       "artist_url": "https://bsky.app/profile/cardqueen.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky/social/post/3m6zmuejiak2q",
-      "desc": "",
+      "desc": "Cowen with his solomon's seal",
       "date_str": "June 23, 2025",
       "tags": [],
       "hidden": false
@@ -1866,7 +1889,7 @@ var data = {
       "artist": "argilla",
       "artist_url": "https://bsky.app/profile/babykatafan.bsky.social",
       "art_url": "https://x.com/PEve862/status/1797150835958268077",
-      "desc": "",
+      "desc": "Lara with her lily of the valley",
       "date_str": "June 2, 2024",
       "tags": [],
       "hidden": false
@@ -1878,7 +1901,7 @@ var data = {
       "artist": "Yoru",
       "artist_url": "https://x.com/yoruelci",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmuejiak2q",
-      "desc":"",
+      "desc":"Sleuf with his calla lily",
       "date_str": "May 29, 2025",
       "tags": [],
       "hidden": false
@@ -1890,7 +1913,7 @@ var data = {
       "artist": "honeybee",
       "artist_url": "https://instagram.com/honey.moondrop",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmuejiak2q",
-      "desc": "",
+      "desc": "Ronan with his mullein",
       "date_str": "September 4, 2025",
       "tags": [],
       "hidden": false
@@ -1914,7 +1937,7 @@ var data = {
       "artist": "hushtulip",
       "artist_url": "https://x.com/hushtulip",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmulwp2s2q",
-      "desc": "",
+      "desc": "Robert with his pink cyclamen",
       "date_str": "July 21, 2025",
       "tags": [],
       "hidden": false
@@ -1938,7 +1961,7 @@ var data = {
       "artist": "Kiryuu_Sara",
       "artist_url": "https://x.com/Kiryuu_Sara",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lb345dkbuk2g",
-      "desc": "",
+      "desc": "King Ced with his mother's primroses and his father's clematis",
       "date_str": "November 16, 2024",
       "tags": [],
       "hidden": false
@@ -1950,7 +1973,7 @@ var data = {
       "artist": "GreenTapir0415",
       "artist_url": "https://x.com/GreenTapir0415",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lnspzxxlm22x",
-      "desc": "",
+      "desc": "Lara with her lily of the valley flowers and the forget me nots she shared with the Magi",
       "date_str": "April 27, 2025",
       "tags": [],
       "hidden": false
@@ -1962,7 +1985,7 @@ var data = {
       "artist": "GreenTapir0415",
       "artist_url": "https://x.com/GreenTapir0415",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lt3jdtcmbk2m",
-      "desc": "",
+      "desc": "Oifey with Naoise's ixeris, Alec's yellow bouvardia, and Arden's cistus on his left and Byron's hwathorn, Ethlyn's chrysanthemum, and Sigurd's periwinkle on his right. In his hand in Seliph's zephyr flower",
       "date_str": "July 2, 2025",
       "tags": [],
       "hidden": false
@@ -1986,7 +2009,7 @@ var data = {
       "artist": "Moriner",
       "artist_url": "https://x.com/moriner_7",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mc47spsyqk2i",
-      "desc": "",
+      "desc": "Erinys with a bouquet of Annand, Lahna, Dithorba, and Pamela's flowers",
       "date_str": "January 8, 2026",
       "tags": [],
       "hidden": false
@@ -1998,7 +2021,7 @@ var data = {
       "artist": "Mornier",
       "artist_url": "https://x.com/moriner_7",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3md4f4iexds2p",
-      "desc": "",
+      "desc": "Erinys as queen with a bouquet of Fee, Misha, Karin, and Ced's flowers",
       "date_str": "January 23, 2026",
       "tags": [],
       "hidden": false
@@ -2010,7 +2033,7 @@ var data = {
       "artist": "Mornier",
       "artist_url": "https://x.com/moriner_7",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mfeyld4usc2k",
-      "desc": "",
+      "desc": "Lewyn with Erinys's flower",
       "date_str": "February 15, 2026",
       "tags": [],
       "hidden": false
@@ -2046,7 +2069,7 @@ var data = {
       "artist": "Sooh",
       "artist_url": "https://bsky.app/profile/soohshii.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mriuie6qls2i",
-      "desc": "",
+      "desc": "Ares with his flower, tansy, covering his missing eye",
       "date_str": "July 24, 2026",
       "tags": [],
       "hidden": false
@@ -2058,7 +2081,7 @@ var data = {
       "artist": "Erikensa",
       "artist_url": "https://bsky.app/profile/erikensa.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mfuzkoz5hs2t",
-      "desc": "",
+      "desc": "Tristan holding a branch of his almond blossoms and Jeanne holding a branch of her plum blossoms",
       "date_str": "February 16, 2026",
       "tags": [],
       "hidden": false
@@ -2082,7 +2105,7 @@ var data = {
       "artist": "atmosgwab",
       "artist_url": "https://x.com/atmosgwab",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mux6wym23s2u",
-      "desc": "",
+      "desc": "Eyvel with a wilted amaryllis flower, the flower that represents Edain and Brigid",
       "date_str": "September 6, 2026",
       "tags": [],
       "hidden": false
@@ -2090,37 +2113,12 @@ var data = {
     {
       "src": ["https://i.imgur.com/XapgCBc.png"],
       "thumbnail": "https://imgur.com/XapgCBc.png",
-      "title": "Lara statice and sweet pea",
+      "title": "Remembrance and Thank you for a Lovely Time",
       "artist": "atmosgwab",
       "artist_url": "https://x.com/atmosgwab",
-      "art_url": "",
+      "art_url": "Lara holding statice, the first flower whose meaning she shared with Leif, with sweet peas, the goodbye flowers she suggested Leif give Asbel, floating around her",
       "desc": "",
       "date_str": "September 21, 2026",
-      "tags": [],
-      "hidden": false
-    },
-    
-    {
-      "src": ["https://i.imgur.com/SAyaXwp.png"],
-      "thumbnail": "https://imgur.com/SAyaXwp.png",
-      "title": "Arvis and Saias light magic",
-      "artist": "Kuoh",
-      "artist_url": "https://x.com/kuohsan",
-      "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mmabwwabic2z",
-      "desc": "",
-      "date_str": "May 19, 2026",
-      "tags": [],
-      "hidden": false
-    },
-    {
-      "src": ["https://i.imgur.com/Sc6yWo8.png"],
-      "thumbnail": "https://imgur.com/Sc6yWo8.png",
-      "title": "Saias fire magic",
-      "artist": "Kuoh",
-      "artist_url": "https://x.com/kuohsan",
-      "art_url": "",
-      "desc": "",
-      "date_str": "May 19, 2026",
       "tags": [],
       "hidden": false
     },
@@ -2131,12 +2129,11 @@ var data = {
       "artist": "Cortashy",
       "artist_url": "https://x.com/cortashy",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3msjklh4ke22q",
-      "desc": "",
+      "desc": "Tina and Perne surrounded by Troude and Salem's flowers",
       "date_str": "February 27, 2026",
       "tags": [],
       "hidden": false
     },
-    
     {
       "src": ["https://i.imgur.com/cbq7ApS.png"],
       "thumbnail": "https://imgur.com/cbq7ApS.png",
@@ -2144,7 +2141,7 @@ var data = {
       "artist": "Yasmeen",
       "artist_url": "https://bsky.app/profile/yamisha.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mul227jm6c26",
-      "desc": "",
+      "desc": "Glade with a silver lance wrapped in Robert, Cain, Alva, Dorias and Selfina's flowers facing Finn with his brave lance wrapped in Alfiona, Calf, Ethlyn, Quan, and Lachesis's flowers",
       "date_str": "July 30, 2026",
       "tags": [],
       "hidden": false
@@ -2180,7 +2177,7 @@ var data = {
       "artist": "Reshje0",
       "artist_url": "https://x.com/Reshje0",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mpo3m6tu2k2k",
-      "desc": "",
+      "desc": "Little Leif with his hydrangeas still pink and older Leif with his blue hydrangeas",
       "date_str": "July 1, 2026",
       "tags": [],
       "hidden": false 
