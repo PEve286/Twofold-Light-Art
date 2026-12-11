@@ -312,6 +312,18 @@ var data = {
       "hidden": false
     },
     {
+      "src": ["https://i.imgur.com/su55slF.png"],
+      "thumbnail": "https://imgur.com/su55slF.png",
+      "title": "Shiny Leif",
+      "artist": "Maya.n317",
+      "artist_url": "https://www.instagram.com/golden_egg_st",
+      "art_url": "",
+      "desc": "",
+      "date_str": "December 10, 2026",
+      "tags": [],
+      "hidden": false
+    },
+    {
       "src": ["https://i.imgur.com/5AnIzeJ.png"],
       "thumbnail": "https://imgur.com/5AnIzeJ.png",
       "title": "Birthday Leif",
