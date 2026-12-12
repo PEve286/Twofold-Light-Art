@@ -324,6 +324,18 @@ var data = {
       "hidden": false
     },
     {
+      "src": ["https://i.imgur.com/bv1XP40.png"],
+      "thumbnail": "https://imgur.com/bv1XP40.png",
+      "title": "Bright Leif",
+      "artist": "Maya.n317",
+      "artist_url": "https://www.instagram.com/golden_egg_st",
+      "art_url": "",
+      "desc": "",
+      "date_str": "December 10, 2026",
+      "tags": [],
+      "hidden": false
+    },
+    {
       "src": ["https://i.imgur.com/5AnIzeJ.png"],
       "thumbnail": "https://imgur.com/5AnIzeJ.png",
       "title": "Birthday Leif",
@@ -1092,6 +1104,18 @@ var data = {
       "hidden": false
     },
     {
+      "src": ["https://i.imgur.com/Q0zzLKl.png"],
+      "thumbnail": "https://imgur.com/Q0zzLKl.png",
+      "title": "Resting after warping",
+      "artist": "vinushka333",
+      "artist_url": "https://bsky.app/profile/vinushka333.bsky.social",
+      "art_url": "",
+      "desc": "Leif, Asbel, and Nanna resting outside of the Loptyrian monastery after warping to it in Chapter 40",
+      "date_str": "December 11, 2026",
+      "tags": [],
+      "hidden": false
+    },
+    {
       "src": ["https://i.imgur.com/qM6bowH.png"],
       "thumbnail": "https://i.imgur.com/qM6bowH.png",
       "title": "Leif Coronation",
@@ -1422,7 +1446,7 @@ var data = {
       "artist": "wcv2",
       "artist_url": "https://x.com/wcv3two",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lcdehzhjok2e",
-      "desc": "",
+      "desc": "Leif as Death",
       "date_str": "December 2, 2024",
       "tags": [],
       "hidden": false
@@ -1434,7 +1458,7 @@ var data = {
       "artist": "wcv2",
       "artist_url": "https://x.com/wcv3two",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lcdei3n57s2e",
-      "desc": "",
+      "desc": "Nanna as Strength",
       "date_str": "December 2, 2024",
       "tags": [],
       "hidden": false
@@ -1446,7 +1470,7 @@ var data = {
       "artist": "wcv2",
       "artist_url": "https://x.com/wcv3two",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lcdei55j322e",
-      "desc": "",
+      "desc": "Asbel as The Sun",
       "date_str": "December 2, 2024",
       "tags": [],
       "hidden": false
@@ -1470,7 +1494,7 @@ var data = {
       "artist": "wcv2",
       "artist_url": "https://x.com/wcv3two",
       "art_url": "bsky.app/profile/peve862.bsky.social/post/3mep27bzvcc26",
-      "desc": "",
+      "desc": "Linoan and Arion as The Lovers",
       "date_str": "January 7, 2026",
       "tags": [],
       "hidden": false
@@ -1482,7 +1506,7 @@ var data = {
       "artist": "wcv2",
       "artist_url": "https://x.com/wcv3two",
       "art_url": "bsky.app/profile/peve862.bsky.social/post/3mggg47ot4kcv",
-      "desc": "",
+      "desc": "Ced as The Magician",
       "date_str": "March 3, 2026",
       "tags": [],
       "hidden": false
@@ -1494,7 +1518,7 @@ var data = {
       "artist": "wcv2",
       "artist_url": "https://x.com/wcv3two",
       "art_url": "bsky.app/profile/peve862.bsky.social/post/3milmlyw2e22l",
-      "desc": "",
+      "desc": "Mareeta as The Chariot",
       "date_str": "April 3, 2026",
       "tags": [],
       "hidden": false
@@ -1506,7 +1530,7 @@ var data = {
       "artist": "wcv2",
       "artist_url": "https://x.com/wcv3two",
       "art_url": "bsky.app/profile/peve862.bsky.social/post/3mjsf4veekk2c",
-      "desc": "",
+      "desc": "Eyvel as The Empress",
       "date_str": "April 17, 2026",
       "tags": [],
       "hidden": false
@@ -1518,7 +1542,7 @@ var data = {
       "artist": "wcv2",
       "artist_url": "https://x.com/wcv3two",
       "art_url": "bsky.app/profile/peve862.bsky.social/post/3moyklqpce22l",
-      "desc": "",
+      "desc": "Dorias as The Emperor",
       "date_str": "June 22, 2026",
       "tags": [],
       "hidden": false
@@ -1530,7 +1554,7 @@ var data = {
       "artist": "wcv2",
       "artist_url": "https://x.com/wcv3two",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mucr63hvgc27",
-      "desc": "",
+      "desc": "August as The Hermit",
       "date_str": "August 25, 2026",
       "tags": [],
       "hidden": false
@@ -1542,7 +1566,7 @@ var data = {
       "artist": "wcv2",
       "artist_url": "https://x.com/wcv3two",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mv4qos7fzs2t",
-      "desc": "",
+      "desc": "Sara as The High Priestess",
       "date_str": "September 1, 2026",
       "tags": [],
       "hidden": false
@@ -1554,6 +1578,7 @@ var data = {
       "artist": "wcv2",
       "artist_url": "https://x.com/wcv3two",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mvbo7vsluc2v",
+      "desc": "Finn as Judgment",
       "date_str": "September 7, 2026",
       "tags": [],
       "hidden": false
@@ -1565,7 +1590,7 @@ var data = {
       "artist": "tsunrugi",
       "artist_url": "https://x.com/tsunrugi",
       "art_url": "https://x.com/PEve862/status/1576592198799306752",
-      "desc": "",
+      "desc": "Leif surrounded by his blue hydrangea",
       "date_str": "October 2, 2022",
       "tags": [],
       "hidden": false
@@ -1577,7 +1602,7 @@ var data = {
       "artist": "tsunrugi",
       "artist_url": "https://x.com/tsunrugi",
       "art_url": "https://x.com/PEve862/status/1701588015536021651",
-      "desc": "",
+      "desc": "Linoan surrounded by her magnolia",
       "date_str": "September 12, 2023",
       "tags": [],
       "hidden": false
@@ -1589,8 +1614,8 @@ var data = {
       "artist": "tsunrugi",
       "artist_url": "https://x.com/tsunrugi",
       "art_url": "",
-      "desc": "",
-      "date_str": "",
+      "desc": "Sara surrounded by her lotuses",
+      "date_str": "July 27, 2023",
       "tags": [],
       "hidden": false
     },
@@ -1601,7 +1626,7 @@ var data = {
       "artist": "nyawn5",
       "artist_url": "https://bsky.app/profile/nekoyawn5.bsky.social",
       "art_url": "https://x.com/nekoyawn5/status/1792925818521637131",
-      "desc": "",
+      "desc": "Leif with a bouquet of Nanna, Asbel, and Finn's flowers",
       "date_str": "May 21, 2024",
       "tags": [],
       "hidden": false
@@ -1613,7 +1638,7 @@ var data = {
       "artist": "racc_chan",
       "artist_url": "https://x.com/racc_chan",
       "art_url": "",
-      "desc": "",
+      "desc": "Asbel with a crown of his campanula flowers",
       "date_str": "October 18, 2026",
       "tags": [],
       "hidden": false
@@ -1661,7 +1686,7 @@ var data = {
       "artist": "Kiryuu_Sara",
       "artist_url": "https://x.com/Kiryuu_Sara",
       "art_url": "https://x.com/PEve862/status/1797150835958268077",
-      "desc": "",
+      "desc": "Lachesis with her pink rose",
       "date_str": "June 2, 2024",
       "tags": [],
       "hidden": false
@@ -1673,7 +1698,7 @@ var data = {
       "artist": "Kiryuu_Sara",
       "artist_url": "https://x.com/Kiryuu_Sara",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lrbvctpeek2s",
-      "desc": "",
+      "desc": "Finn with Lachesis's pink rose",
       "date_str": "June 9, 2025",
       "tags": [],
       "hidden": false
@@ -1685,7 +1710,7 @@ var data = {
       "artist": "a_o_hi_to",
       "artist_url": "https://x.com/a_o_hi_to",
       "art_url": "https://x.com/PEve862/status/1797150835958268077",
-      "desc": "",
+      "desc": "Selfina with her rosemary",
       "date_str": "June 2, 2024",
       "tags": [],
       "hidden": false
@@ -1697,7 +1722,7 @@ var data = {
       "artist": "a_o_hi_to",
       "artist_url": "https://x.com/a_o_hi_to",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mbuhpelgk22u",
-      "desc": "",
+      "desc": "Glade with Selfina's rosemary",
       "date_str": "January 6, 2026",
       "tags": [],
       "hidden": false
@@ -1709,7 +1734,7 @@ var data = {
       "artist": "izusibiki",
       "artist_url": "https://x.com/izusibiki",
       "art_url": "https://x.com/PEve862/status/1771657136302399733",
-      "desc": "",
+      "desc": "Salem with his dandelion",
       "date_str": "March 23, 2023",
       "tags": [],
       "hidden": false
@@ -1721,7 +1746,7 @@ var data = {
       "artist": "izusibiki",
       "artist_url": "https://x.com/izusibiki",
       "art_url": "",
-      "desc": "",
+      "desc": "Perne with Salem's dandelion",
       "date_str": "April 29, 2026",
       "tags": [],
       "hidden": false
@@ -1733,7 +1758,7 @@ var data = {
       "artist": "Sam Domic",
       "artist_url": "https://x.com/Liam_dcanaveris",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmuptn4c2q",
-      "desc": "",
+      "desc": "Lifis with his red foxglove",
       "date_str": "September 21, 2025",
       "tags":[],
       "hidden": false
@@ -1745,7 +1770,7 @@ var data = {
       "artist": "myo/ava",
       "artist_url": "https://bsky.app/profile/nshav.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmuptn4c2q",
-      "desc": "",
+      "desc": "Marty with his mirabilis flower",
       "date_str": "September 14, 2025",
       "tags": [],
       "hidden": false
@@ -1757,7 +1782,7 @@ var data = {
       "artist": "Beetol",
       "artist_url": "https://bsky.app/profile/beetol.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmuejiak2q",
-      "desc": "",
+      "desc": "Dagdar with his cactus flower",
       "date_str": "July 9, 2025",
       "tags": [],
       "hidden": false
@@ -1769,7 +1794,7 @@ var data = {
       "artist": "Purririn",
       "artist_url": "https://x.com/Purririn",
       "art_url": "https://x.com/Purririn/status/1857413228415812068",
-      "desc": "",
+      "desc": "Dean with his sweet william",
       "date_str": "November 15, 2024",
       "tags": [],
       "hidden": false
@@ -1781,7 +1806,7 @@ var data = {
       "artist": "lilkrAR7",
       "artist_url": "",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lqmln7wvd22x",
-      "desc": "",
+      "desc": "Ralf with his wild rose",
       "date_str": "June 2, 2025",
       "tags": [],
       "hidden": false
@@ -1793,7 +1818,7 @@ var data = {
       "artist": "namelia",
       "artist_url": "https://ko-fi.com/namelia",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmulwp2s2q",
-      "desc": "",
+      "desc": "Alva with his sunflower",
       "date_str": "August 23, 2025",
       "tags": [],
       "hidden": false
@@ -1805,7 +1830,7 @@ var data = {
       "artist": "Aizeis",
       "artist_url": "https://artistree.io/aizeis",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmuptn4c2q",
-      "desc": "",
+      "desc": "Shannam with his horseshoe geranium",
       "date_str": "September 28, 2025",
       "tags":[],
       "hidden": false
@@ -1817,7 +1842,7 @@ var data = {
       "artist": "adriftcarp",
       "artist_url": "https://bsky.app/profile/adriftcarp.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmulwp2s2q",
-      "desc": "",
+      "desc": "Cain with his sage",
       "date_str": "July 3, 2025",
       "tags": [],
       "hidden": false
@@ -1829,7 +1854,7 @@ var data = {
       "artist": "Groshia",
       "artist_url": "https://groshia-portfolio.carrd.co/",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmulwp2s2q",
-      "desc":"",
+      "desc":"Conomor with his hyssops",
       "date_str": "September 5, 2025",
       "tags": [],
       "hidden": false
@@ -1841,7 +1866,7 @@ var data = {
       "artist": "aeshinou",
       "artist_url": "https://ko-fi.com/aeshinou",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmuptn4c2q",
-      "desc": "",
+      "desc": "Ilios with his kalmia",
       "date_str": "October 31, 2025",
       "tags": [],
       "hidden": false
@@ -1853,7 +1878,7 @@ var data = {
       "artist": "akobon",
       "artist_url": "https://bsky.app/profile/akobonbon.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lqmln7wvd22x",
-      "desc": "",
+      "desc": "Troude with his lavender",
       "date_str": "June 2, 2025",
       "tags": [],
       "hidden": false
@@ -1865,8 +1890,8 @@ var data = {
       "artist": "Gale",
       "artist_url": "https://x.com/sampleduckling",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lqmln7wvd22x",
-      "desc": "",
-      "date_str": "",
+      "desc": "Safy with her freesia",
+      "date_str": "March 7, 2025",
       "tags": [],
       "hidden": false
     },
@@ -1997,7 +2022,7 @@ var data = {
       "artist": "Yeouko",
       "artist_url": "https://bsky.app/profile/yeouko.bsky.social",
       "art_url": "",
-      "desc": "Ethnia with Bloom's datura and Tailtiu's crocus flowers",
+      "desc": "Ethnia with Bloom's datura and Tailtiu's crocus in her hair",
       "date_str": "December 7, 2026",
       "tags": [],
       "hidden": false
@@ -2033,7 +2058,7 @@ var data = {
       "artist": "Mornier",
       "artist_url": "https://x.com/moriner_7",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mfeyld4usc2k",
-      "desc": "Lewyn with Erinys's flower",
+      "desc": "Lewyn with Erinys's primroses",
       "date_str": "February 15, 2026",
       "tags": [],
       "hidden": false
@@ -2045,7 +2070,7 @@ var data = {
       "artist": "Akobon",
       "artist_url": "https://x.com/AkobonArt",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lzmigkd6n224",
-      "desc": "",
+      "desc": "Forseti's goldenrod growing over Lewyn",
       "date_str": "September 24, 2025",
       "tags": [],
       "hidden": false
@@ -2069,7 +2094,7 @@ var data = {
       "artist": "Sooh",
       "artist_url": "https://bsky.app/profile/soohshii.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mriuie6qls2i",
-      "desc": "Ares with his flower, tansy, covering his missing eye",
+      "desc": "Ares with his tansy covering his missing eye",
       "date_str": "July 24, 2026",
       "tags": [],
       "hidden": false
@@ -2147,13 +2172,25 @@ var data = {
       "hidden": false
     },
     {
+      "src": ["https://i.imgur.com/mhhu5dA.png"],
+      "thumbnail": "https://imgur.com/mhhu5dA.png",
+      "title": "Those Lost Along the Way",
+      "artist": "Yasmeen",
+      "artist_url": "https://bsky.app/profile/yamisha.bsky.social",
+      "art_url": "",
+      "desc": "Leif with the flowers of Dorias, Selfina, Salem, Sleuf, Lara, Ralf, Cain, Marty, Dagdar, Ronan, Safy, Shannam, Conomor, Troude, Ilios, Robert, Dean, Lifis, Alva, and Miranda",
+      "date_str": "December 11, 2026",
+      "tags": [],
+      "hidden": false
+    },
+    {
       "src": ["https://i.imgur.com/d7HpEh1.png"],
       "thumbnail": "https://imgur.com/d7HpEh1.png",
       "title": "Carrion lewisia rebirth crown",
       "artist": "hong170488",
       "artist_url": "https://x.com/hong170488",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mk765qxfes2h",
-      "desc": "",
+      "desc": "Carrion with a crown made of lewisia flowers to represent rebirth and renewal",
       "date_str": "April 22, 2026",
       "tags": [],
       "hidden": false
@@ -2165,7 +2202,7 @@ var data = {
       "artist": "nonoworks",
       "artist_url": "https://bsky.app/profile/nonoworks.bsky.social",
       "art_url": "https://bsky.app/profile/nonoworks.bsky.social/post/3mxfou6m5xc2i",
-      "desc": "",
+      "desc": "Linoan with a crown of lewisia flowers to represent rebirth and renewal",
       "date_str": "October 8, 2026",
       "tags": [],
       "hidden": false
@@ -2177,7 +2214,7 @@ var data = {
       "artist": "galangbr_",
       "artist_url": "https://bsky.app/profile/galangbr.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mydn2g53wk25",
-      "desc": "Nanna offering a Queen Anne's Lace flower which represents sanctuary and protection",
+      "desc": "Nanna offering a Queen Anne's Lace flower to represent sanctuary and protection",
       "date_str": "October 20, 2026",
       "tags": [],
       "hidden": false
@@ -2189,7 +2226,7 @@ var data = {
       "artist": "Reshje0",
       "artist_url": "https://x.com/Reshje0",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mpo3m6tu2k2k",
-      "desc": "Little Leif with his hydrangeas still pink and older Leif with his blue hydrangeas",
+      "desc": "Little Leif with his hydrangeas still pink for deep love and heartfelt emotions and older Leif with his blue hydrangeas for regret, apology, and understanding for someone else",
       "date_str": "July 1, 2026",
       "tags": [],
       "hidden": false 
