@@ -810,7 +810,7 @@ var data = {
       "artist": "Lazzle",
       "artist_url": "https://bsky.app/profile/lazzledazzle.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mupqvq4ysc2k",
-      "desc": "",
+      "desc": "Daisy annoying Asaello as only a sibling can",
       "date_str": "September 4, 2026",
       "tags": [],
       "hidden": false
@@ -894,8 +894,8 @@ var data = {
       "artist": "Aegis_Asu",
       "artist_url": "https://x.com/Aegis_Asu",
       "art_url": "",
-      "desc": "",
-      "date_str": "",
+      "desc": "The best NPC enemy in Thracia",
+      "date_str": "October 24, 2023",
       "tags": [],
       "hidden": false
     },
@@ -966,7 +966,7 @@ var data = {
       "artist": "Leenaegin",
       "artist_url": "https://x.com/leenaegin",
       "art_url": "https://x.com/PEve862/status/1878943976839131395",
-      "desc": "",
+      "desc": "Nanna with the torn Heim scroll, Leif with the stabbed Mjolnir tome and tip of Gunnir, and Asbel with the hilt of Balmung",
       "date_str": "January 13, 2025",
       "tags": [],
       "hidden": false
