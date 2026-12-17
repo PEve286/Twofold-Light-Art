@@ -511,7 +511,7 @@ var data = {
       "artist_url": "https://bsky.app/profile/spectacledraws.bsky.social",
       "art_url": "",
       "desc": "",
-      "date_str": "",
+      "date_str": "April 23, 2024",
       "tags": [],
       "hidden": false
     },
@@ -523,7 +523,7 @@ var data = {
       "artist_url": "https://bsky.app/profile/adamcreyton.bsky.social",
       "art_url": "",
       "desc": "",
-      "date_str": "",
+      "date_str": "September 9, 2023",
       "tags": [],
       "hidden": false
     },
@@ -787,7 +787,7 @@ var data = {
       "artist_url": "https://x.com/tangerine_mess",
       "art_url": "",
       "desc": "",
-      "date_str": "",
+      "date_str": "January 15, 2025",
       "tags": [],
       "hidden": false
     },
@@ -1015,7 +1015,7 @@ var data = {
       "artist_url": "https://bsky.app/profile/adamcreyton.bsky.social",
       "art_url": "",
       "desc": "Sketches based on scenes from the first twelve chapters",
-      "date_str": "",
+      "date_str": "December 14, 2022",
       "tags": [],
       "hidden": false
     },
@@ -1638,7 +1638,7 @@ var data = {
       "artist": "Ursla99",
       "artist_url": "https://x.com/ursla99",
       "art_url": "https://x.com/ursla99/status/1857383108594508099",
-      "desc": "",
+      "desc": "Fred and Olwen with Fred's red camellia and Fred wearing Olwen's rudbeckia",
       "date_str": "November 15, 2024",
       "tags": [],
       "hidden": false
@@ -1650,7 +1650,7 @@ var data = {
       "artist": "catyyps",
       "artist_url": "https://bsky.app/profile/catyyps.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3ln4jbvjnuc2d",
-      "desc": "",
+      "desc": "Brighton with Machyua's snapdragon and Machyua with Brighton's astrantia",
       "date_str": "April 18, 2025",
       "tags": [],
       "hidden": false
@@ -1662,7 +1662,7 @@ var data = {
       "artist": "ArcaneSouls",
       "artist_url": "https://bsky.app/profile/did:plc:egh622nvozuqbxqm2vukpd4a",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3mxupby3uec2g",
-      "desc": "",
+      "desc": "Arion and Linoan with Arion's yellow begonia and Linoan's magnolia",
       "date_str": "October 13, 2026",
       "tags":[],
       "hidden": false
@@ -1674,7 +1674,7 @@ var data = {
       "artist": "Kiryuu_Sara",
       "artist_url": "https://x.com/Kiryuu_Sara",
       "art_url": "https://x.com/PEve862/status/1797150835958268077",
-      "desc": "Lachesis with her pink rose",
+      "desc": "Lachesis with her pink rose for refinement, grace, confidence, sympathy, appreciation, admiration, and gentle love",
       "date_str": "June 2, 2024",
       "tags": [],
       "hidden": false
@@ -1698,7 +1698,7 @@ var data = {
       "artist": "a_o_hi_to",
       "artist_url": "https://x.com/a_o_hi_to",
       "art_url": "https://x.com/PEve862/status/1797150835958268077",
-      "desc": "Selfina with her rosemary",
+      "desc": "Selfina with her rosemary for remembrance, commitment, love, mourning, and happiness in marriage",
       "date_str": "June 2, 2024",
       "tags": [],
       "hidden": false
@@ -1722,7 +1722,7 @@ var data = {
       "artist": "izusibiki",
       "artist_url": "https://x.com/izusibiki",
       "art_url": "https://x.com/PEve862/status/1771657136302399733",
-      "desc": "Salem with his dandelion",
+      "desc": "Salem with his dandelion for healing from emotional pain and physical injury, surviving through challenges and difficulties, freedom, hope, wishes, and resilience",
       "date_str": "March 23, 2023",
       "tags": [],
       "hidden": false
@@ -1746,7 +1746,7 @@ var data = {
       "artist": "Sam Domic",
       "artist_url": "https://x.com/Liam_dcanaveris",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmuptn4c2q",
-      "desc": "Lifis with his red foxglove",
+      "desc": "Lifis with his red foxglove for deceit, insincerity, and survival instinct",
       "date_str": "September 21, 2025",
       "tags":[],
       "hidden": false
@@ -1758,7 +1758,7 @@ var data = {
       "artist": "myo/ava",
       "artist_url": "https://bsky.app/profile/nshav.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmuptn4c2q",
-      "desc": "Marty with his mirabilis flower",
+      "desc": "Marty with his mirabilis flower for timidity and simplicity",
       "date_str": "September 14, 2025",
       "tags": [],
       "hidden": false
@@ -1770,7 +1770,7 @@ var data = {
       "artist": "Beetol",
       "artist_url": "https://bsky.app/profile/beetol.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmuejiak2q",
-      "desc": "Dagdar with his cactus flower",
+      "desc": "Dagdar with his cactus flower for endurance, protection, strength, adaptability, and warmth",
       "date_str": "July 9, 2025",
       "tags": [],
       "hidden": false
@@ -1782,7 +1782,7 @@ var data = {
       "artist": "Purririn",
       "artist_url": "https://x.com/Purririn",
       "art_url": "https://x.com/Purririn/status/1857413228415812068",
-      "desc": "Dean with his sweet william",
+      "desc": "Dean with his sweet william for gallantry, masculinity, courage, bravery, and finesse",
       "date_str": "November 15, 2024",
       "tags": [],
       "hidden": false
@@ -1794,7 +1794,7 @@ var data = {
       "artist": "lilkrAR7",
       "artist_url": "",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lqmln7wvd22x",
-      "desc": "Ralf with his wild rose",
+      "desc": "Ralf with his wild rose for simplicity",
       "date_str": "June 2, 2025",
       "tags": [],
       "hidden": false
@@ -1806,7 +1806,7 @@ var data = {
       "artist": "namelia",
       "artist_url": "https://ko-fi.com/namelia",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmulwp2s2q",
-      "desc": "Alva with his sunflower",
+      "desc": "Alva with his sunflower for loyalty, devotion, optimism, and friendship",
       "date_str": "August 23, 2025",
       "tags": [],
       "hidden": false
@@ -1818,7 +1818,7 @@ var data = {
       "artist": "Aizeis",
       "artist_url": "https://artistree.io/aizeis",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmuptn4c2q",
-      "desc": "Shannam with his horseshoe geranium",
+      "desc": "Shannam with his horseshoe geranium for folly, deceit, unexpected meeting, ingenuinty, and friendship",
       "date_str": "September 28, 2025",
       "tags":[],
       "hidden": false
@@ -1830,7 +1830,7 @@ var data = {
       "artist": "adriftcarp",
       "artist_url": "https://bsky.app/profile/adriftcarp.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmulwp2s2q",
-      "desc": "Cain with his sage",
+      "desc": "Cain with his sage for wisdom, thoughtfulness, and esteem",
       "date_str": "July 3, 2025",
       "tags": [],
       "hidden": false
@@ -1842,7 +1842,7 @@ var data = {
       "artist": "Groshia",
       "artist_url": "https://groshia-portfolio.carrd.co/",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmulwp2s2q",
-      "desc":"Conomor with his hyssops",
+      "desc":"Conomor with his hyssops for protection, penitence, humility, and sacrifice",
       "date_str": "September 5, 2025",
       "tags": [],
       "hidden": false
@@ -1854,7 +1854,7 @@ var data = {
       "artist": "aeshinou",
       "artist_url": "https://ko-fi.com/aeshinou",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmuptn4c2q",
-      "desc": "Ilios with his kalmia",
+      "desc": "Ilios with his kalmia for ambition, treachery, and perseverance",
       "date_str": "October 31, 2025",
       "tags": [],
       "hidden": false
@@ -1866,7 +1866,7 @@ var data = {
       "artist": "akobon",
       "artist_url": "https://bsky.app/profile/akobonbon.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lqmln7wvd22x",
-      "desc": "Troude with his lavender",
+      "desc": "Troude with his lavender for devotion, calmness, caution, and trust",
       "date_str": "June 2, 2025",
       "tags": [],
       "hidden": false
@@ -1878,7 +1878,7 @@ var data = {
       "artist": "Gale",
       "artist_url": "https://x.com/sampleduckling",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3lqmln7wvd22x",
-      "desc": "Safy with her freesia",
+      "desc": "Safy with her freesia for friendship, trust, innocence, and faithfulness",
       "date_str": "March 7, 2025",
       "tags": [],
       "hidden": false
@@ -1886,11 +1886,11 @@ var data = {
     {
       "src": ["https://i.imgur.com/gq78vyA.png"],
       "thumbnail": "https://imgur.com/gq78vyA.png",
-      "title": "Cowen solomon's seal",
+      "title": "Cohen solomon's seal",
       "artist": "CardQueen",
       "artist_url": "https://bsky.app/profile/cardqueen.bsky.social",
       "art_url": "https://bsky.app/profile/peve862.bsky/social/post/3m6zmuejiak2q",
-      "desc": "Cowen with his solomon's seal",
+      "desc": "Cohen with his solomon's seal for wisdom, secrecy, protection, and triumph over evil",
       "date_str": "June 23, 2025",
       "tags": [],
       "hidden": false
@@ -1902,7 +1902,7 @@ var data = {
       "artist": "argilla",
       "artist_url": "https://bsky.app/profile/babykatafan.bsky.social",
       "art_url": "https://x.com/PEve862/status/1797150835958268077",
-      "desc": "Lara with her lily of the valley",
+      "desc": "Lara with her lily of the valley for sweetness, humility, rebirth, and the return of happiness",
       "date_str": "June 2, 2024",
       "tags": [],
       "hidden": false
@@ -1914,7 +1914,7 @@ var data = {
       "artist": "Yoru",
       "artist_url": "https://x.com/yoruelci",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmuejiak2q",
-      "desc":"Sleuf with his calla lily",
+      "desc":"Sleuf with his calla lily for sympathy, holiness, faithfulness, new beginnings, and new life after death",
       "date_str": "May 29, 2025",
       "tags": [],
       "hidden": false
@@ -1926,7 +1926,7 @@ var data = {
       "artist": "honeybee",
       "artist_url": "https://instagram.com/honey.moondrop",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmuejiak2q",
-      "desc": "Ronan with his mullein",
+      "desc": "Ronan with his mullein for take courage, protection, and good nature",
       "date_str": "September 4, 2025",
       "tags": [],
       "hidden": false
@@ -1938,7 +1938,7 @@ var data = {
       "artist": "Dotty",
       "artist_url": "https://x.com/Dotted_Clouds",
       "art_url": "https://x.com/PEve862/status/1829682701961699533",
-      "desc": "Dorias with morning glories trailing up his missing arm",
+      "desc": "Dorias with his morning glories trailing up his missing arm",
       "date_str": "August 30, 2024",
       "tags": [],
       "hidden": false
@@ -1950,7 +1950,7 @@ var data = {
       "artist": "hushtulip",
       "artist_url": "https://x.com/hushtulip",
       "art_url": "https://bsky.app/profile/peve862.bsky.social/post/3m6zmulwp2s2q",
-      "desc": "Robert with his pink cyclamen",
+      "desc": "Robert with his pink cyclamen for devoted heart and timidity",
       "date_str": "July 21, 2025",
       "tags": [],
       "hidden": false
@@ -1992,7 +1992,7 @@ var data = {
       "hidden": false
     },
     {
-      "src": "https://i.imgur.com/HqYw08c.png",
+      "src": ["https://i.imgur.com/HqYw08c.png"],
       "thumbnail": "https://imgur.com/HqYw08c.png",
       "title": "Oifey Flowers of Chalphy",
       "artist": "GreenTapir0415",
@@ -2016,7 +2016,7 @@ var data = {
       "hidden": false
     },
     {
-      "src": "https://i.imgur.com/9x7jnkg.png",
+      "src": ["https://i.imgur.com/9x7jnkg.png"],
       "thumbnail": "https://i.imgur.com/9x7jnkg.png",
       "title": "Erinys Flowers of Those Who Came Before",
       "artist": "Moriner",
