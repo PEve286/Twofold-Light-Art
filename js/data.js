@@ -2160,8 +2160,8 @@ var data = {
       "hidden": false
     },
     {
-      "src": ["https://i.imgur.com/FK8UeWn.png"],
-      "thumbnail": "https://imgur.com/FK8UeWn.png",
+      "src": ["https://i.imgur.com/C0Ta4sG.png"],
+      "thumbnail": "https://imgur.com/C0Ta4sG.png",
       "title": "Those Lost Along the Way",
       "artist": "Yasmeen",
       "artist_url": "https://bsky.app/profile/yamisha.bsky.social",
