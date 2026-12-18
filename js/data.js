@@ -2160,13 +2160,13 @@ var data = {
       "hidden": false
     },
     {
-      "src": ["https://i.imgur.com/mhhu5dA.png"],
-      "thumbnail": "https://imgur.com/mhhu5dA.png",
+      "src": ["https://i.imgur.com/FK8UeWn.png"],
+      "thumbnail": "https://imgur.com/FK8UeWn.png",
       "title": "Those Lost Along the Way",
       "artist": "Yasmeen",
       "artist_url": "https://bsky.app/profile/yamisha.bsky.social",
       "art_url": "",
-      "desc": "Leif with the flowers of Dorias, Selfina, Salem, Sleuf, Lara, Ralf, Cain, Marty, Dagdar, Ronan, Safy, Shannam, Conomor, Troude, Ilios, Robert, Dean, Lifis, Alva, and Miranda",
+      "desc": "Leif with the flowers of Dorias, Selfina, Salem, Sleuf, Lara, Ralf, Cain, Marty, Dagdar, Ronan, Safy, Shannam, Conomor, Troude, Ilios, Robert, Dean, Lifis, Alva, and Miranda in his cape and holding Julius's white lily",
       "date_str": "December 11, 2026",
       "tags": [],
       "hidden": false
